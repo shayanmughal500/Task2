@@ -1,0 +1,116 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #fff;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 100px;
+  background: #f5f5f5;
+}
+
+.hero-left {
+  flex: 1;
+}
+
+.hero-left h2 {
+  letter-spacing: 3px;
+  margin: 20px 0 10px;
+}
+
+.hero-right {
+  flex: 1;
+  text-align: right;
+}
+
+.hero-right img {
+  width: 100%;
+  max-width: 450px;
+}
+
+/* FEATURE SECTIONS */
+.feature {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 100px;
+  gap: 60px;
+}
+
+/* THIS IS THE KEY — reverses the order for Messages section */
+.feature.reverse {
+  flex-direction: row-reverse;
+}
+
+.feature-image {
+  flex: 1;
+}
+
+.feature-image img {
+  width: 100%;
+  max-width: 350px;
+}
+
+.feature-text {
+  flex: 1;
+}
+
+.feature-text h2 {
+  letter-spacing: 4px;
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.feature-text p {
+  color: #888;
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+/* Alternate background colors */
+.feature:nth-child(even) {
+  background: #f5f5f5;
+}
+
+/* BUTTONS */
+.buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.buttons img {
+  height: 45px;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 60px 20px;
+  background: #fff;
+}
+
+.footer .buttons {
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.footer a {
+  color: #4CAF50;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.footer img:last-child {
+  margin-top: 20px;
+  width: 80px;
+}
